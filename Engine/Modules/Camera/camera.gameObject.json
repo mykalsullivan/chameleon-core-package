@@ -1,0 +1,12 @@
+{
+  "id": "core:camera",
+  "components":
+  {
+    "Position": { "x": 0, "y": 10 },
+    "Dimensions": { "width": 800, "height": 600 },
+    "Velocity": { "x": 0, "y": 0 },
+    "Transform": { "zoom": 1 },
+    "Lerp": { "enabled": true },
+    "Camera": {}
+  }
+}

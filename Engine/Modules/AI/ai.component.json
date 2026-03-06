@@ -1,0 +1,16 @@
+{
+  "id": "AI",
+  "fields":
+  [
+    {
+      "id": "type",
+      "type": "string"
+    },
+    {
+      "id": "availableActions",
+      "type": "array",
+      "value":
+      []
+    }
+  ]
+}

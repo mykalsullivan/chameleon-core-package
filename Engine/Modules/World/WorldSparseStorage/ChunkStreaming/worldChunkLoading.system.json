@@ -1,0 +1,7 @@
+{
+    "id": "worldChunkLoading",
+    "rate": 60,
+    "dependencies": [],
+    "allowedAPIs": ["Entities", "World"],
+    "script": "worldChunkLoading.script.js"
+}

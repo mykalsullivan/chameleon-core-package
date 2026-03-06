@@ -1,0 +1,7 @@
+{
+  "id": "mobSpawning",
+  "rate": 20,
+  "dependencies": ["physics"],
+  "allowedAPIs": ["Entities", "World"],
+  "script": "mobSpawningSystem.script.js"
+}

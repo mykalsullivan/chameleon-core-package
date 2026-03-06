@@ -1,0 +1,13 @@
+{
+  "id": "inputMap",
+  "fields":
+  [
+    {
+      "id": "binds",
+      "type": "list",
+      "listType": "reference",
+      "referenceType": "keybind",
+      "data": []
+    }
+  ]
+}
